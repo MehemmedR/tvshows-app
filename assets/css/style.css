@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #111;
+    color: #fff;
+}
+
+header {
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    background: #000;
+}
+
+#searchInput {
+    padding: 10px;
+    width: 200px;
+}
+
+#showList {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.show-card {
+    background: #222;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.show-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+#loadMoreBtn {
+    display: block;
+    margin: 30px auto;
+    padding: 10px 20px;
+}
