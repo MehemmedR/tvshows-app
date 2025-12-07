@@ -1,22 +1,38 @@
 <!DOCTYPE html>
 <html lang="az">
 <head>
-    <meta charset="UTF-8">
-    <title>Shows</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>TV Shows — NetWatch</title>
+  <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
+  <header>
+    <div class="brand">
+      <a href="index.html">NetWatch Shows</a>
+    </div>
+    <div class="controls">
+      <div id="filters">
+        <input id="searchInput" placeholder="Axtar..." />
+        <select id="genreFilter">
+          <option value="">Hamısı</option>
+        </select>
+      </div>
+    </div>
+  </header>
 
-<header>
-    <h1>TV Shows</h1>
-    <input type="text" id="searchInput" placeholder="Axtar...">
-</header>
+  <main>
+    <section id="showList" class="grid"></section>
+    <div class="actions">
+      <button id="loadMoreBtn">Daha çox</button>
+    </div>
+  </main>
 
-<main>
-    <div id="showList"></div>
-    <button id="loadMoreBtn">Daha çox</button>
-</main>
+  <footer>
+    <p>© 2025 NetWatch — TV Shows</p>
+  </footer>
 
-<script src="assets/js/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="assets/js/app.js"></script>
 </body>
 </html>
